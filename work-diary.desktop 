@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=Work Diary
+Comment=Offline Daily Diary, Tasks, and Habit Tracker
+Exec=%h/.local/bin/work-diary
+Icon=work-diary
+Terminal=false
+Type=Application
+Categories=Utility;Office;
+Keywords=diary;notes;tasks;todo;habits;reminders;
+StartupNotify=true
+StartupWMClass=work-diary
+Actions=OpenNotes;
+
+[Desktop Action OpenNotes]
+Name=Open Notes Folder
+Exec=xdg-open %h/.local/share/work-diary/data/notes
